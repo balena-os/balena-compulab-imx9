@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update layers/poky to 0096c7084e2bcfb9f136e827a7fe94920744ac6a
+      hash: ec78c97824781a179b5024b9ce957afeca7321dc
+      body: Update layers/poky
+      footer:
+        Changelog-entry: Update layers/poky to 0096c7084e2bcfb9f136e827a7fe94920744ac6a
+        changelog-entry: Update layers/poky to 0096c7084e2bcfb9f136e827a7fe94920744ac6a
+      author: balena-renovate[bot]
+      nested: []
+  version: 9.3.2+rev1
+  title: ""
+  date: 2026-12-05T02:09:17.688Z
+- commits:
     - subject: Update layers/meta-balena to 465576c0a75b202a06074c645f1fea0af81861ca
       hash: 8a3b81154a8150e947e5ca5b251f06c09b055391
       body: Update layers/meta-balena
