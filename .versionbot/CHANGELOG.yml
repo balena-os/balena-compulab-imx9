@@ -1,4 +1,44 @@
 - commits:
+    - subject: Update layers/meta-balena to 26fca74fae34d273f7132daa204f4a1af21118ee
+      hash: 12ba40d20801f4ea221d56570074e91f7238ff44
+      body: Update layers/meta-balena
+      footer:
+        Changelog-entry: Update layers/meta-balena to 26fca74fae34d273f7132daa204f4a1af21118ee
+        changelog-entry: Update layers/meta-balena to 26fca74fae34d273f7132daa204f4a1af21118ee
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update docker Docker tag to v19.03.15
+              hash: b99de143bc74981667877919bb4c45325a3196f5
+              body: |
+                Update docker from 19.03.10 to 19.03.15
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: meta-balena-9.4.10
+          title: ""
+          date: 2026-12-30T19:11:25.261Z
+        - commits:
+            - subject: "tests/disk-watchdog: Disable test on device which does not include
+                this component"
+              hash: 1b9a141abaa10c40f33447e1a5dfd380b967be30
+              body: ""
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Alexandru Costache <alexandru@balena.io>
+                signed-off-by: Alexandru Costache <alexandru@balena.io>
+              author: Alexandru
+              nested: []
+          version: meta-balena-9.4.9
+          title: ""
+          date: 2026-12-30T10:30:25.219Z
+  version: 9.4.10
+  title: ""
+  date: 2026-12-31T01:30:09.362Z
+- commits:
     - subject: Update balena-yocto-scripts to 0d6da848b46e1b399fc46fc5e0abfa4a50140166
       hash: 9af91356b43db0f87f564e063f4613c081878ec0
       body: Update balena-yocto-scripts
